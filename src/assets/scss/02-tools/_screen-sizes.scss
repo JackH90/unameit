@@ -1,0 +1,35 @@
+$mobile-min-width: 410px;
+$tablet-portrait-min-width: 768px;
+$tablet-landscape-min-width: 1024px;
+$desktop-medium-min-width: 1440px;
+$desktop-large-min-width: 1920px;
+
+@mixin for-mobile-up {
+  @media screen and (min-width: $mobile-min-width) {
+    @content;
+  }
+}
+
+@mixin for-tablet-portrait-up {
+  @media screen and (min-width: $tablet-portrait-min-width) {
+    @content;
+  }
+}
+
+@mixin for-tablet-landscape-up {
+  @media screen and (min-width: $tablet-landscape-min-width) {
+    @content;
+  }
+}
+
+@mixin for-desktop-medium-up {
+  @media screen and (min-width: $desktop-medium-min-width) {
+    @content;
+  }
+}
+
+@mixin for-desktop-large-up {
+  @media screen and (min-width: $desktop-large-min-width) {
+    @content;
+  }
+}

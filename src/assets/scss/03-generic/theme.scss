@@ -1,0 +1,17 @@
+@use "../01-settings/color";
+@use "../01-settings/typography";
+
+:root {
+  --primary-background-color: #{color.$primary-background-color};
+  --primary-foreground-color: #{color.$primary-foreground-color};
+  --secondary-background-color: #{color.$secondary-background-color};
+  --secondary-foreground-color: #{color.$secondary-foreground-color};
+  --tertiary-background-color: #{color.$tertiary-background-color};
+  --tertiary-foreground-color: #{color.$tertiary-foreground-color};
+  --quaternary-background-color: #{color.$quaternary-background-color};
+  --quaternary-foreground-color: #{color.$quaternary-foreground-color};
+  --body-font-family: #{typography.$body-font-family};
+  --body-font-weight: #{typography.$body-font-weight};
+  --header-font-family: #{typography.$header-font-family};
+  --header-font-weight: #{typography.$header-font-weight};
+}

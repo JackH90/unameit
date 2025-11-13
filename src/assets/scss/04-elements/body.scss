@@ -1,0 +1,18 @@
+@use "../02-tools/screen-sizes";
+
+body {
+  background-image: url("@/assets/img/background.svg");
+  background-color: var(--primary-background-color);
+  background-repeat: no-repeat;
+  background-position: top left;
+  background-size: 750px;
+  color: var(--primary-foreground-color);
+  font-family: var(--body-font-family);
+  font-size: 16px;
+  font-weight: var(--body-font-weight);
+  line-height: 1.25;
+
+  @include screen-sizes.for-tablet-portrait-up {
+    background-size: 100%;
+  }
+}

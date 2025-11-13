@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b8e96815-0585-4f63-ac85-a770e54c09b9" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/env.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eslint.config.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/favicon.ico" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/App.vue" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/img/background.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/scss/01-settings/_color.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/scss/01-settings/_index.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/scss/01-settings/_typography.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/scss/02-tools/_index.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/scss/02-tools/_screen-sizes.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/scss/03-generic/_index.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/scss/03-generic/reset.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/scss/03-generic/theme.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/scss/04-elements/_index.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/scss/04-elements/body.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/scss/04-elements/text.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/scss/main.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/SortablePostList/Posts/Post/Post.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/SortablePostList/Posts/Post/Post.vue" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/SortablePostList/Posts/PostList.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/SortablePostList/Posts/PostList.vue" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/SortablePostList/SortablePostList.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/SortablePostList/SortablePostList.vue" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/SortablePostList/SortedPostHistory/SortedPostHistory.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/SortablePostList/SortedPostHistory/SortedPostHistory.vue" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/SortablePostList/context/sortablePostListContext.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/core/domains/PostInterface.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/core/domains/SortedPostHistory.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/core/ports/apiClient.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/core/services/PostService.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/core/services/PostService.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/core/services/PostServiceInterface.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/infrastructure/adapters/apiClients/FetchAdapter.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/infrastructure/adapters/apiClients/apiClient.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/infrastructure/adapters/apiClients/fakeApiClient.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/infrastructure/api/posts/PostsApiRepository.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/infrastructure/api/posts/PostsApiRepository.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/infrastructure/api/posts/dto/PostDto.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/infrastructure/api/posts/dto/fixtures.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tsconfig.app.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tsconfig.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tsconfig.node.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tsconfig.vitest.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vite.config.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vitest.config.ts" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ChangesViewManager">
+    <option name="groupingKeys">
+      <option value="directory" />
+      <option value="repository" />
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Jackie-Huynh_cmcom"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/JackH90/unameit.git&quot;,
+    &quot;accountId&quot;: &quot;7de54f7e-fcfa-4c10-ad06-d769418ff6c7&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="35EemA1pivXpBihlYfVPa0U7rzs" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="autoscrollFromSource" value="true" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JavaScript Debug.__devtools__.executor": "Debug",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "Vitest.Post.executor": "Run",
+    "Vitest.PostList.executor": "Run",
+    "Vitest.PostService.executor": "Run",
+    "Vitest.PostsApiRepository.executor": "Run",
+    "Vitest.SortablePostList.executor": "Run",
+    "Vitest.SortablePostList.vue.executor": "Run",
+    "Vitest.SortedPostHistory.executor": "Run",
+    "git-widget-placeholder": "main",
+    "javascript.nodejs.core.library.configured.version": "22.21.1",
+    "javascript.nodejs.core.library.typings.version": "22.19.0",
+    "last_opened_file_path": "/Users/Jackie.Huynh/Projects/unameit",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_interpreter_path": "/Users/Jackie.Huynh/.nvm/versions/node/v22.21.1/bin/node",
+    "nodejs_package_manager_path": "npm",
+    "prettierjs.PrettierConfiguration.Package": "/Users/Jackie.Huynh/Projects/unameit/node_modules/prettier",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "ts.external.directory.path": "/Users/Jackie.Huynh/Projects/unameit/node_modules/typescript/lib",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/src/core/services" />
+      <recent name="$PROJECT_DIR$/src/components/SortablePostList" />
+      <recent name="$PROJECT_DIR$/src/components/SortablePostList/SortedPostHistory" />
+      <recent name="$PROJECT_DIR$/src/assets" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/assets/img" />
+      <recent name="$PROJECT_DIR$/src/components/SortablePostList/Posts" />
+      <recent name="$PROJECT_DIR$/src/Core" />
+      <recent name="$PROJECT_DIR$/src/components/SortablePostList" />
+    </key>
+    <key name="es6.move.members.recent.items">
+      <recent name="$PROJECT_DIR$/src/components/SortablePostList/context/sortablePostListContext.ts" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JavaScript Debug.__devtools__">
+    <configuration name="PostService" type="JavaScriptTestRunnerVitest" temporary="true" nameIsGenerated="true">
+      <node-interpreter value="project" />
+      <vitest-package value="$PROJECT_DIR$/node_modules/vitest" />
+      <working-dir value="$PROJECT_DIR$" />
+      <vitest-options value="--run" />
+      <envs />
+      <scope-kind value="SUITE" />
+      <test-file value="$PROJECT_DIR$/src/core/services/PostService.spec.ts" />
+      <test-names>
+        <test-name value="PostService" />
+      </test-names>
+      <method v="2" />
+    </configuration>
+    <configuration name="PostsApiRepository" type="JavaScriptTestRunnerVitest" temporary="true" nameIsGenerated="true">
+      <node-interpreter value="project" />
+      <vitest-package value="$PROJECT_DIR$/node_modules/vitest" />
+      <working-dir value="$PROJECT_DIR$" />
+      <vitest-options value="--run" />
+      <envs />
+      <scope-kind value="SUITE" />
+      <test-file value="$PROJECT_DIR$/src/infrastructure/api/posts/PostsApiRepository.spec.ts" />
+      <test-names>
+        <test-name value="PostsApiRepository" />
+      </test-names>
+      <method v="2" />
+    </configuration>
+    <configuration name="SortablePostList" type="JavaScriptTestRunnerVitest" temporary="true" nameIsGenerated="true">
+      <node-interpreter value="project" />
+      <vitest-package value="$PROJECT_DIR$/node_modules/vitest" />
+      <working-dir value="$PROJECT_DIR$" />
+      <vitest-options value="--run" />
+      <envs />
+      <scope-kind value="SUITE" />
+      <test-file value="$PROJECT_DIR$/src/components/SortablePostList/SortablePostList.spec.ts" />
+      <test-names>
+        <test-name value="SortablePostList" />
+      </test-names>
+      <method v="2" />
+    </configuration>
+    <configuration name="SortablePostList.vue" type="JavaScriptTestRunnerVitest" temporary="true" nameIsGenerated="true">
+      <node-interpreter value="project" />
+      <vitest-package value="$PROJECT_DIR$/node_modules/vitest" />
+      <working-dir value="$PROJECT_DIR$" />
+      <vitest-options value="--run" />
+      <envs />
+      <scope-kind value="SUITE" />
+      <test-file value="$PROJECT_DIR$/src/components/SortablePostList/SortablePostList.spec.ts" />
+      <test-names>
+        <test-name value="SortablePostList.vue" />
+      </test-names>
+      <method v="2" />
+    </configuration>
+    <configuration name="__devtools__" type="JavascriptDebugType" temporary="true" nameIsGenerated="true" uri="http://localhost:5174/__devtools__/">
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JavaScript Debug.__devtools__" />
+        <item itemvalue="Vitest.PostService" />
+        <item itemvalue="Vitest.PostsApiRepository" />
+        <item itemvalue="Vitest.SortablePostList" />
+        <item itemvalue="Vitest.SortablePostList.vue" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b8e96815-0585-4f63-ac85-a770e54c09b9" name="Changes" comment="" />
+      <created>1762679814903</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762679814903</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>
